@@ -1,0 +1,19 @@
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Wed, 23 Dec 2026 21:26:02 +0000
+Label: Rampart
+Origin: Rampart
+Suite: stable
+MD5Sum:
+ 7fb21e7810d4b3bae96185a93574a135              950 main/binary-amd64/Packages
+ 5a529968cd6eb3af9455c48645c5391a              624 main/binary-amd64/Packages.gz
+SHA1:
+ fb10eed53b280772d1a87d6e5ab61b9b463e39e8              950 main/binary-amd64/Packages
+ 2b535a6dfa7bc33f41781bfdc18e4b08d063ad56              624 main/binary-amd64/Packages.gz
+SHA256:
+ c4223830f529f70aee9ecff5642bc20e580db74a61661521998860f4b64be9b4              950 main/binary-amd64/Packages
+ 590ea527f5538ba7fec3c96c4817bf64166e58149b42e9eb27064de37d6ddbe5              624 main/binary-amd64/Packages.gz
+SHA512:
+ a192958c53d6cf56116fa4ba4f31eb1e67413af2a42c30bbf695dd0b561f2e2c33932657df41d7c2781aaf43b0fd0d48e0609dfabae7d7798f24447534fa0678              950 main/binary-amd64/Packages
+ ba5da8461a7ed03b8d5bd62bfaaa58b0e70207ab8cc81e6943760cbbd9a149ca08da8617fb736a6909cd961c14eca433fc2eef6757df054ad8c33f598517aefa              624 main/binary-amd64/Packages.gz

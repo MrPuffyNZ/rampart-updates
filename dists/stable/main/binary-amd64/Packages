@@ -1,0 +1,21 @@
+Package: rampart
+Version: 0.1.7
+Architecture: amd64
+Maintainer: Rampart maintainers <root@localhost>
+Depends: systemd (>= 252), nftables, dnsmasq, ppp, suricata, suricata-update, wireguard-tools, ca-certificates
+Filename: pool/rampart_0.1.7_amd64.deb
+Size: 5619526
+MD5sum: 7f2bf6ab85901c707d7f5ab21fc3e0f0
+SHA1: fc4872e26b01efc0d0c5eb6be0c4563dbd694597
+SHA256: 950afe543838715529a13eb7d784bfae48c432dca46c756638d46a31b89c03b1
+Section: net
+Priority: optional
+Description: Rampart router and firewall
+ Declarative router and firewall management for Linux: nftables firewall and
+ NAT, DHCP and DNS, WireGuard VPN, country blocking and Suricata intrusion
+ detection, with a web interface and staged, auto-reverting configuration.
+Rampart-Notes:
+ - Updates page: check for and install new versions from the web interface
+ - Automatic return to the previous version if an update does not start
+ - Installer no longer picks a Wi-Fi adapter as the WAN port
+
