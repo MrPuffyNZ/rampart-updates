@@ -19,3 +19,27 @@ Rampart-Notes:
  - Automatic return to the previous version if an update does not start
  - Installer no longer picks a Wi-Fi adapter as the WAN port
 
+Package: rampart
+Version: 0.2.0
+Architecture: amd64
+Maintainer: Rampart maintainers <root@localhost>
+Depends: systemd (>= 252), nftables, dnsmasq, ppp, iputils-ping, suricata, suricata-update, wireguard-tools, ca-certificates
+Filename: pool/rampart_0.2.0_amd64.deb
+Size: 5737946
+MD5sum: 9e0919ec143962e4eaf1d2c34487f546
+SHA1: c508300f680e6ab5c7f24c0d73f9a3e269249d87
+SHA256: c671b380017cd1a4ef9495783058ab586a3b310a3cd77323fc54453848131483
+Section: net
+Priority: optional
+Description: Rampart router and firewall
+ Declarative router and firewall management for Linux: nftables firewall and
+ NAT, DHCP and DNS, WireGuard VPN, country blocking and Suricata intrusion
+ detection, with a web interface and staged, auto-reverting configuration.
+Rampart-Notes:
+ - Devices page: see every device, how much internet it uses, pause it, or set times without internet
+ - Ad and site blocking: block ads, malicious, adult, gambling or social media sites for the whole house
+ - Backup and restore: download all settings as an encrypted file and load them again
+ - Network tools: ping, trace the route, look up names, wake a sleeping computer
+ - Faster start: the boot menu waits one second, also after a power cut
+ - Firewall rules: optional blocking of internet addresses that scan this router
+
