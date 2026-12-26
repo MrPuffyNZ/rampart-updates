@@ -173,3 +173,32 @@ Rampart-Notes:
  - How to report a weakness in Rampart in private: see System, Settings
  - Nothing changes in what your firewall lets through
 
+Package: rampart
+Version: 0.9.0
+Architecture: amd64
+Maintainer: Rampart maintainers <root@localhost>
+Depends: systemd (>= 252), nftables, iproute2, dnsmasq, ppp, iputils-ping, suricata, suricata-update, wireguard-tools, ca-certificates
+Filename: pool/rampart_0.9.0_amd64.deb
+Size: 8745984
+MD5sum: 304bfba43a527366a4c617ab0345d508
+SHA1: 4abd925998dc5e325b4394d80eb6bd96e5ede5b8
+SHA256: d76e3a49b99b78636963a91d31837bc10ba1eccb7ca71a684f50cfd1ef89a827
+Section: net
+Priority: optional
+Description: Rampart router and firewall
+ Declarative router and firewall management for Linux: nftables firewall and
+ NAT, DHCP and DNS, WireGuard VPN, country blocking and Suricata intrusion
+ detection, with a web interface and staged, auto-reverting configuration.
+Rampart-Notes:
+ - Recovery watchdog: a small separate program that checks Rampart is still working. If a change is not confirmed, or Rampart stops working after a change, it brings the previous settings back, even when Rampart itself has frozen or crashed. It also restarts Rampart if it stops answering, and loads the firewall again if its rules are gone
+ - Changes are refused while the watchdog is not running, because there would be no safety net
+ - If the settings file is damaged, the router starts with the newest good settings from its history instead of not starting
+ - Alerts: the router tells you about a lost internet connection, serious attack alerts, a failed update, a full disk, recovery actions, stopped protection and password guessing. They are listed under System, Alerts, with a bell at the top of every page. Sending them by e-mail through your own mail provider is optional and off until you set it up
+ - Static routes: tell Rampart about networks behind another router of yours. Does nothing until you add one
+ - Logs are deleted after 30 days; you can set another number of days (System, Settings). The page shows the space used and the oldest entry. Records of sign-ins and changes are kept for a year. Incidents are never deleted automatically
+ - Fixed: in the mode "Detect and block", the router's own connections were dropped. Update checks, new signatures and country lists did not arrive. Your devices were not affected. All earlier versions. **If you use this mode, switch to "Detect and alert" before you install this update, and back afterwards**
+ - Fixed: connections that are open when intrusion detection starts in that mode are no longer cut
+ - The raw intrusion detection log is now started afresh every day and compressed. On some installations it could grow without limit before
+ - After a power cut, the first entry in the audit log could be missing from the page, and a change taken back while starting was not recorded. Both fixed; entries are also written to disk at once now
+ - Nothing changes in what your firewall lets through
+
