@@ -91,3 +91,30 @@ Rampart-Notes:
  - The menu is grouped into Network, Security, Services and System. Firewall pages are now under Security. All addresses of pages stay the same.
  - Nothing changes in your firewall, routes or settings.
 
+Package: rampart
+Version: 0.6.0
+Architecture: amd64
+Maintainer: Rampart maintainers <root@localhost>
+Depends: systemd (>= 252), nftables, dnsmasq, ppp, iputils-ping, suricata, suricata-update, wireguard-tools, ca-certificates
+Filename: pool/rampart_0.6.0_amd64.deb
+Size: 7610612
+MD5sum: 97a049091fd74f2268bb3f383876f03e
+SHA1: 7936eb7c3ac4e1a59cd754d60de1f49a306d0853
+SHA256: 38869412d6810e7aa7b8216daceb7b0de151514bc6445fe42196f85e60c5975b
+Section: net
+Priority: optional
+Description: Rampart router and firewall
+ Declarative router and firewall management for Linux: nftables firewall and
+ NAT, DHCP and DNS, WireGuard VPN, country blocking and Suricata intrusion
+ detection, with a web interface and staged, auto-reverting configuration.
+Rampart-Notes:
+ - Global traffic: a world map of the countries your network exchanges data with, now or over up to 30 days
+ - Traffic intelligence: which device used how much internet and for what kind of traffic, by hour or day
+ - Network topology: a live map of your network, including switches and access points that announce themselves
+ - Device inventory in place of Devices: maker, type, group, notes, address history, and a list you can search and save
+ - Security intelligence, Security analytics, Threat origins, Threat timeline, Threat classification and Affected devices: everything the firewall and intrusion detection recorded, kept for 31 days
+ - Incidents: collect alerts as evidence, add notes, and record what came of it. Only you can confirm one
+ - The country map needs a list from ipdeny.com. The router fetches it only after you press the button
+ - The router now counts bytes per connection, listens for switches on your own networks, and keeps these records on its own disk. Nothing is sent anywhere
+ - Nothing changes in what your firewall lets through
+
