@@ -118,3 +118,29 @@ Rampart-Notes:
  - The router now counts bytes per connection, listens for switches on your own networks, and keeps these records on its own disk. Nothing is sent anywhere
  - Nothing changes in what your firewall lets through
 
+Package: rampart
+Version: 0.7.0
+Architecture: amd64
+Maintainer: Rampart maintainers <root@localhost>
+Depends: systemd (>= 252), nftables, iproute2, dnsmasq, ppp, iputils-ping, suricata, suricata-update, wireguard-tools, ca-certificates
+Filename: pool/rampart_0.7.0_amd64.deb
+Size: 7639434
+MD5sum: 756f0db224cc7419ebe9420f866dda5a
+SHA1: 059fef20a836d981e39568bdb4201d724983df1c
+SHA256: 07e79f5efdd943ce3a636dc728d8347b7af7a8ff3b8ea17bf5024dcee23df02b
+Section: net
+Priority: optional
+Description: Rampart router and firewall
+ Declarative router and firewall management for Linux: nftables firewall and
+ NAT, DHCP and DNS, WireGuard VPN, country blocking and Suricata intrusion
+ detection, with a web interface and staged, auto-reverting configuration.
+Rampart-Notes:
+ - Traffic priority: decide who goes first when your internet line is full. Streaming, big downloads, torrents and FTP are first by default; change the order, or give one device its own place. Off until you turn it on
+ - Intrusion detection keeps running when you change settings that have nothing to do with it
+ - Fixed: after switching to "Detect and block", blocking only began after the next nightly update. It now begins after a few minutes
+ - Fixed: a signature update could be missed while the engine was still starting. On boxes with little memory the engine is restarted instead of reloaded, so an update no longer stalls the router
+ - Built with a newer version of Go that fixes five known weaknesses in Go itself
+ - Every version is now checked automatically for known weaknesses, stored secrets and input that could crash it, and cannot be published if a check fails
+ - Port forwards, WireGuard, IPv6, country blocking and "Detect and block" have been tested with live traffic between virtual machines
+ - Nothing changes in what your firewall lets through
+
