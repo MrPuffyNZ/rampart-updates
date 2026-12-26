@@ -144,3 +144,32 @@ Rampart-Notes:
  - Port forwards, WireGuard, IPv6, country blocking and "Detect and block" have been tested with live traffic between virtual machines
  - Nothing changes in what your firewall lets through
 
+Package: rampart
+Version: 0.8.0
+Architecture: amd64
+Maintainer: Rampart maintainers <root@localhost>
+Depends: systemd (>= 252), nftables, iproute2, dnsmasq, ppp, iputils-ping, suricata, suricata-update, wireguard-tools, ca-certificates
+Filename: pool/rampart_0.8.0_amd64.deb
+Size: 7788090
+MD5sum: 8b759af96506a72ded951bc71f0f1bec
+SHA1: d99b34c8e155c1e64b0b3801545a086b24412072
+SHA256: 1ff4484e9b361e52886b2d5a6adbfa6c097e557292d6bd06c898b3fd7f0fd519
+Section: net
+Priority: optional
+Description: Rampart router and firewall
+ Declarative router and firewall management for Linux: nftables firewall and
+ NAT, DHCP and DNS, WireGuard VPN, country blocking and Suricata intrusion
+ detection, with a web interface and staged, auto-reverting configuration.
+Rampart-Notes:
+ - Firewall rules: search, filter and group them; drag them into order or move them with the keyboard; switch, export or delete several at once. Before anything is stored you see which traffic would be treated differently
+ - The router points out rules that are never used, contradict each other or open too much. It never changes a rule by itself
+ - Try a connection: see what the firewall would do with it and why, without sending anything
+ - Rules can have an end date, for a visitor or a supplier. Each shows how much it matched and when it last did
+ - Export rules to a file and import them on another Rampart router. Imported rules start switched off
+ - NAT: port forwards that also work from inside your network, rules of your own before automatic translation, networks that keep their own address, and a list of translated connections in use
+ - Two people changing settings at the same time can no longer overwrite each other unseen
+ - Optional: install Debian's security updates every night (System, Updates). Off until you turn it on
+ - A rule that writes to the log now writes at most 10 lines a second, so a flood of blocked traffic cannot push older entries out of the log. It still blocks everything. Weakness, low, all earlier versions
+ - How to report a weakness in Rampart in private: see System, Settings
+ - Nothing changes in what your firewall lets through
+
