@@ -65,3 +65,29 @@ Rampart-Notes:
  - Intrusion detection inspects whole packets on fast connections (fixes "AF-PACKET truncated packet")
  - Intrusion detection page: Suricata's technical notes are kept apart from security alerts
 
+Package: rampart
+Version: 0.5.0
+Architecture: amd64
+Maintainer: Rampart maintainers <root@localhost>
+Depends: systemd (>= 252), nftables, dnsmasq, ppp, iputils-ping, suricata, suricata-update, wireguard-tools, ca-certificates
+Filename: pool/rampart_0.5.0_amd64.deb
+Size: 6711336
+MD5sum: c556ecc9dce99fbee0344034ae8087a7
+SHA1: 1505a56c162e84e345b31ad46f5b9b492c9ccfa8
+SHA256: a00229b1a98ad8fdc07af83615ccbbfd54d76fc081b23cbba453113ac82c7c2b
+Section: net
+Priority: optional
+Description: Rampart router and firewall
+ Declarative router and firewall management for Linux: nftables firewall and
+ NAT, DHCP and DNS, WireGuard VPN, country blocking and Suricata intrusion
+ detection, with a web interface and staged, auto-reverting configuration.
+Rampart-Notes:
+ - New Command centre in place of the dashboard: a large bandwidth chart (live, 5 minutes, 1 hour, 24 hours, 7 and 30 days), with pause, enlarge, a table view and a CSV download.
+ - The router now records traffic history for every port itself, so the chart no longer starts empty when you open the page. Times without a reading show as gaps, never as zero.
+ - Gateway latency, loss and jitter, measured with a few pings to your provider only while the page is open.
+ - Security overview for the last 24 hours: packets the firewall denied and why, intrusion alerts by severity, and what prevention mode dropped. The figures are kept apart on purpose.
+ - Network ports drawn with their status and speed. Select one for its details; VLANs show on the port that carries them. The Interfaces page works the same way.
+ - New look in dark and light, with a button to switch. Colours, spacing and menu width are remembered for each account.
+ - The menu is grouped into Network, Security, Services and System. Firewall pages are now under Security. All addresses of pages stay the same.
+ - Nothing changes in your firewall, routes or settings.
+
