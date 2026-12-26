@@ -43,3 +43,25 @@ Rampart-Notes:
  - Faster start: the boot menu waits one second, also after a power cut
  - Firewall rules: optional blocking of internet addresses that scan this router
 
+Package: rampart
+Version: 0.3.0
+Architecture: amd64
+Maintainer: Rampart maintainers <root@localhost>
+Depends: systemd (>= 252), nftables, dnsmasq, ppp, iputils-ping, suricata, suricata-update, wireguard-tools, ca-certificates
+Filename: pool/rampart_0.3.0_amd64.deb
+Size: 5775336
+MD5sum: 18b4cdd7723bd85c1d7424b9825510cd
+SHA1: 355fa6bd9731550ba74875f59174352966c2f1dc
+SHA256: 3e819a4623ca710ca57db27c3adda22684aa89ce1b2bced3a6083d165b54fea1
+Section: net
+Priority: optional
+Description: Rampart router and firewall
+ Declarative router and firewall management for Linux: nftables firewall and
+ NAT, DHCP and DNS, WireGuard VPN, country blocking and Suricata intrusion
+ detection, with a web interface and staged, auto-reverting configuration.
+Rampart-Notes:
+ - Two-factor sign-in with an authenticator app and recovery codes (System, Accounts and sign-in)
+ - Several accounts, including accounts that can only look
+ - Intrusion detection inspects whole packets on fast connections (fixes "AF-PACKET truncated packet")
+ - Intrusion detection page: Suricata's technical notes are kept apart from security alerts
+

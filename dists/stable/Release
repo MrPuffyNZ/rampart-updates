@@ -1,19 +1,19 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Fri, 25 Dec 2026 21:15:06 +0000
+Date: Sat, 26 Dec 2026 03:06:28 +0000
 Label: Rampart
 Origin: Rampart
 Suite: stable
 MD5Sum:
- 7c0ecc0053f811dc54490355560a3511             2233 main/binary-amd64/Packages
- 681a8923a463403dfcf347583bbffd0f             1038 main/binary-amd64/Packages.gz
+ 3750252c31294285a531083727e1c3ee             3341 main/binary-amd64/Packages
+ 1e5dfe2109c131e1f2ace7a0c01768a2             1338 main/binary-amd64/Packages.gz
 SHA1:
- a63cc1ad4a082308d14a20ca421a72a32891da7f             2233 main/binary-amd64/Packages
- fa5b5fb23f32337d87f9f3a63f077831b8a215f7             1038 main/binary-amd64/Packages.gz
+ 729c8ce8eefb29e223d3fd833b1c8b0bab30f5c1             3341 main/binary-amd64/Packages
+ 7e241ef9ecca1577063058b4ee6956aea112f028             1338 main/binary-amd64/Packages.gz
 SHA256:
- 49a8b46537ac322b469cb63c9d602067252a182ef6c6d20e5b4f43e03c8c22fb             2233 main/binary-amd64/Packages
- acfeba0a4c591b40414e312077eddf6b8f35a3da565f5a0728c598147fcd8b1a             1038 main/binary-amd64/Packages.gz
+ 4b20afc4beb0d8c8ae852eed29cd0012346407f60386273683b3c7ded2ffa929             3341 main/binary-amd64/Packages
+ 5d2c8916cb3788605cc43393503e35f03c5db539470617592c06cf46b5e2b92c             1338 main/binary-amd64/Packages.gz
 SHA512:
- 2a917f4062ef0b0cf2c192a0dd381f554ea993ab600a83f509e1993781007acb722784688ea18aecb6cd2bf119f398396cc5b30e27992c32ae3e5f39550fdd1a             2233 main/binary-amd64/Packages
- f853955912844339d15a2ba068cec48c70806bc5be8f0a78bc4bb9219a95a9160dc8f5a704da55235d7c41c7bfcaa62d8a2efbcfc5df0b83cc9e9bcfddcf422b             1038 main/binary-amd64/Packages.gz
+ b4e15c10d505522c7f14bcf05e8d2fcebf72d08870d55b213820f445c5697cd29f00308bb33b3bb94cc413b4f2ce37ea2a02a1b3006ee92e45307be4b17b2422             3341 main/binary-amd64/Packages
+ c8a46be1d66a7346b6feb2638b05f76cd78ed5aaae4440205c973a85313c5234c39be525115642b026a325249c5c3a7f36e14f4f1cd8790eb282d61288d3da45             1338 main/binary-amd64/Packages.gz
