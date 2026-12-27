@@ -20,6 +20,32 @@ Rampart-Notes:
  - Installer no longer picks a Wi-Fi adapter as the WAN port
 
 Package: rampart
+Version: 0.10.0
+Architecture: amd64
+Maintainer: Rampart maintainers <root@localhost>
+Depends: systemd (>= 252), nftables, iproute2, dnsmasq, ppp, iputils-ping, suricata, suricata-update, wireguard-tools, ca-certificates
+Filename: pool/rampart_0.10.0_amd64.deb
+Size: 8775624
+MD5sum: 49e74514c0e1a37627eb3e7dab931b57
+SHA1: 977dda3070defcf1a420f61bd58ba626ca1d5776
+SHA256: 562bb69d7fbc3b6ea47cfae9d8f4ff74f90e4cc4bfe51fd9650a10cda2b8ca2c
+Section: net
+Priority: optional
+Description: Rampart router and firewall
+ Declarative router and firewall management for Linux: nftables firewall and
+ NAT, DHCP and DNS, WireGuard VPN, country blocking and Suricata intrusion
+ detection, with a web interface and staged, auto-reverting configuration.
+Rampart-Notes:
+ - Blocked ranges: when several addresses of the same range attack the router within a day, the whole range is blocked for a time. Off until you switch it on under Security, Blocked ranges
+ - What counts: trying closed ports, and warnings of the intrusion detection. You choose how many different addresses are needed and how long a block lasts. A range that comes back is blocked for longer, up to a week
+ - Only connections coming in are blocked. Your devices can still open websites in a blocked range
+ - A page shows what is blocked, why and until when, with a button to unblock
+ - "Never block" list. It also applies to the blocking of single addresses that scan the router. Your own networks, your provider's router, your DNS servers and connected VPN devices are never blocked as part of a range
+ - Fixed: when intrusion detection inspected the internet side (`wan`), it did not know the router's internet address and missed most attacks aimed at it. All earlier versions. Inspecting `lan` was not affected. **If you inspect `wan`, expect more alerts after this update**; most will be ordinary internet noise
+ - Fixed: the list of your own networks was forgotten when the signatures were renewed at night
+ - Nothing changes in what your firewall lets through until you switch blocked ranges on. If you use "Detect and block" and inspect `wan`, more attacks can now be recognised and blocked
+
+Package: rampart
 Version: 0.2.0
 Architecture: amd64
 Maintainer: Rampart maintainers <root@localhost>
