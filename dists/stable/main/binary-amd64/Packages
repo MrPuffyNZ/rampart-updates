@@ -72,6 +72,34 @@ Rampart-Notes:
  - Nothing changes in what your firewall lets through
 
 Package: rampart
+Version: 0.12.0
+Architecture: amd64
+Maintainer: Rampart maintainers <root@localhost>
+Depends: systemd (>= 252), nftables, iproute2, dnsmasq, ppp, iputils-ping, suricata, suricata-update, wireguard-tools, ca-certificates
+Filename: pool/rampart_0.12.0_amd64.deb
+Size: 9071996
+MD5sum: 59e84f1eebfa6ef0e883f4d2b014dd36
+SHA1: d695cbda18aa356a47f367df986aa22f8a2493f6
+SHA256: 062dcc0c29c303db5eab1c83c4c60784901c70036f96202fd9b015a3a4d257a6
+Section: net
+Priority: optional
+Description: Rampart router and firewall
+ Declarative router and firewall management for Linux: nftables firewall and
+ NAT, DHCP and DNS, WireGuard VPN, country blocking and Suricata intrusion
+ detection, with a web interface and staged, auto-reverting configuration.
+Rampart-Notes:
+ - Automatic backups of the settings, every day or every Sunday, encrypted with a passphrase you choose. Off until you switch them on under System, Backup and restore
+ - They can also be copied to another computer, such as a NAS, over SFTP. You confirm the identity of that computer once; if it changes, nothing is sent and you get an alert
+ - Every copy is opened again after it is made, and read back after it is sent. A copy that was deleted or damaged on the other computer is replaced
+ - The router keeps the last 14 copies, or as many as you choose, and removes older ones here and there. It never touches other files
+ - Restore any of these copies with a few clicks, or download one
+ - An alert when a backup does not work, or has not reached the other computer for 12 hours
+ - The passphrase itself is not stored on the router, only a key made from it
+ - Rules that their authors mark as information only, such as "Steam is used here", are no longer reported as a serious attack. They are still listed in Threat protection, as low
+ - A backup from another box cannot lock you out any more: Rampart names the ports that this box does not have, and refuses to apply it until you have chosen the right ones
+ - The Command centre now tells when the only backup is on the router itself
+
+Package: rampart
 Version: 0.2.0
 Architecture: amd64
 Maintainer: Rampart maintainers <root@localhost>
