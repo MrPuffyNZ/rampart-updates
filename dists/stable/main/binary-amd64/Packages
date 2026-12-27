@@ -46,6 +46,32 @@ Rampart-Notes:
  - Nothing changes in what your firewall lets through until you switch blocked ranges on. If you use "Detect and block" and inspect `wan`, more attacks can now be recognised and blocked
 
 Package: rampart
+Version: 0.11.0
+Architecture: amd64
+Maintainer: Rampart maintainers <root@localhost>
+Depends: systemd (>= 252), nftables, iproute2, dnsmasq, ppp, iputils-ping, suricata, suricata-update, wireguard-tools, ca-certificates
+Filename: pool/rampart_0.11.0_amd64.deb
+Size: 8903614
+MD5sum: 19b9b028f20cb0eaa1ecdac7e040b0cd
+SHA1: c5067f057abad24b03519f097d58b95006b5c670
+SHA256: 9627cf76a073afde15707fd5d9e402627e0e7faedffc4aefaeb54b49756b3024
+Section: net
+Priority: optional
+Description: Rampart router and firewall
+ Declarative router and firewall management for Linux: nftables firewall and
+ NAT, DHCP and DNS, WireGuard VPN, country blocking and Suricata intrusion
+ detection, with a web interface and staged, auto-reverting configuration.
+Rampart-Notes:
+ - Silence an alert of the intrusion detection that you know to be harmless: for one device or all, one outside address or all, for a day up to a year, with a reason. You see first how many alerts it would hide
+ - Silenced alerts are still recorded, but not counted, not sent by e-mail and not used to block address ranges. They are listed under Security, Intrusion detection, where you can undo each one. What "Detect and block" stops is still stopped
+ - When a silence ends by itself, new alerts are shown again
+ - Incidents can be deleted. The audit log keeps who deleted which one
+ - Send logs to another computer, such as a NAS or a log server (syslog): alerts, the audit log and, if you want, the firewall log. Encrypted, or unencrypted inside your own network only. Off until you set it up under System, Settings
+ - While the log server is away, up to 20,000 records wait on the router. If more come, the oldest are given up; the number is shown and also told to the log server
+ - The Intrusion detection page now shows alerts of the last 31 days, from the same records as the security pages, 50 at a time
+ - Nothing changes in what your firewall lets through
+
+Package: rampart
 Version: 0.2.0
 Architecture: amd64
 Maintainer: Rampart maintainers <root@localhost>
