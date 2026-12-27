@@ -100,6 +100,29 @@ Rampart-Notes:
  - The Command centre now tells when the only backup is on the router itself
 
 Package: rampart
+Version: 0.13.2
+Architecture: amd64
+Maintainer: Rampart maintainers <root@localhost>
+Depends: systemd (>= 252), nftables, iproute2, dnsmasq, ppp, iputils-ping, suricata, suricata-update, wireguard-tools, ca-certificates
+Filename: pool/rampart_0.13.2_amd64.deb
+Size: 8947482
+MD5sum: 849d021240e5c40574a5e49e4d269cf6
+SHA1: 32fb7e6fabbe5258ff9c32622e900eec925b69c5
+SHA256: 68a33eec48f4e67e6b3c72c7e446a1d3f51784faa5cc174f247037e77abd6746
+Section: net
+Priority: optional
+Description: Rampart router and firewall
+ Declarative router and firewall management for Linux: nftables firewall and
+ NAT, DHCP and DNS, WireGuard VPN, country blocking and Suricata intrusion
+ detection, with a web interface and staged, auto-reverting configuration.
+Rampart-Notes:
+ - Automatic backups can also go to Backblaze B2 cloud storage, together with or instead of another computer. They are encrypted before they leave the router
+ - Only a key that is limited to one bucket is accepted, so that the router never holds the key to your whole Backblaze account
+ - Every copy is read back and compared. One that was deleted or damaged there is sent again
+ - Works with a bucket that does not let files be deleted for a set time (Object Lock)
+ - An alert when Backblaze refuses the key, or has not received the newest backup for 12 hours
+
+Package: rampart
 Version: 0.2.0
 Architecture: amd64
 Maintainer: Rampart maintainers <root@localhost>
