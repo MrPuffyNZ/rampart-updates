@@ -147,6 +147,29 @@ Rampart-Notes:
  - In the mode "Detect and block", a wrong signature can no longer lock you out of the router's page or SSH
 
 Package: rampart
+Version: 0.15.0
+Architecture: amd64
+Maintainer: Rampart maintainers <root@localhost>
+Depends: systemd (>= 252), nftables, iproute2, dnsmasq, ppp, iputils-ping, suricata, suricata-update, wireguard-tools, ca-certificates
+Filename: pool/rampart_0.15.0_amd64.deb
+Size: 9141670
+MD5sum: de21c7788ab326b870bfa0aee47c6c03
+SHA1: 6c66357c344cdf703403d01931cb70e0663c5368
+SHA256: 3373df1684f7cac0a141a16227c0c0fc674a031a4fd0e6a38bca4c58c9d2b52d
+Section: net
+Priority: optional
+Description: Rampart router and firewall
+ Declarative router and firewall management for Linux: nftables firewall and
+ NAT, DHCP and DNS, WireGuard VPN, country blocking and Suricata intrusion
+ detection, with a web interface and staged, auto-reverting configuration.
+Rampart-Notes:
+ - "Never blocked": choose devices, software (Steam, Xbox, Minecraft, FTP, torrents, Microsoft updates), your own ports or server names that "Detect and block" always lets through
+ - A list of what "Detect and block" would stop, by the alerts of the last 31 days, so that you can look before you switch it on
+ - Also under "Handling" next to an alert, and with each device
+ - Corrected: applying a change while the signatures were being loaded could take minutes (since 0.14.0)
+ - Corrected: ticking a country under Country blocking, or an interface under Intrusion detection, had no effect
+
+Package: rampart
 Version: 0.2.0
 Architecture: amd64
 Maintainer: Rampart maintainers <root@localhost>

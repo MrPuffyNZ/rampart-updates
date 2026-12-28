@@ -4,26 +4,26 @@ Hash: SHA512
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Mon, 28 Dec 2026 01:35:30 +0000
+Date: Mon, 28 Dec 2026 09:08:41 +0000
 Label: Rampart
 Origin: Rampart
 Suite: stable
 MD5Sum:
- dc16d43c6f24947d47daf4edf3a6efc4            22911 main/binary-amd64/Packages
- 2668eeddcac1e5c252511941036fbf87             7230 main/binary-amd64/Packages.gz
+ e5267055f27090f4e1355337f73e6375            24270 main/binary-amd64/Packages
+ b38266cc06a25de12e5848a19a24d2b7             7554 main/binary-amd64/Packages.gz
 SHA1:
- 898904933e4cbb07bab320a21200ce5e697bd5d1            22911 main/binary-amd64/Packages
- 6b283cf53b97ee1aaf395db2651eda5dbe74d65c             7230 main/binary-amd64/Packages.gz
+ 9081ab4e9bcb4f643aeebe3eaca778f96136d9fd            24270 main/binary-amd64/Packages
+ 167ad1a59db245f61d00c81a518acba22def50c4             7554 main/binary-amd64/Packages.gz
 SHA256:
- cc9376d73621a8f046996d8f47a0884e955f7035c71571699ebd297947e56520            22911 main/binary-amd64/Packages
- 7c414bc6bf8583e73fa1c4ca0c7095765577a5362040b22f33dda54dcec2ba20             7230 main/binary-amd64/Packages.gz
+ 37da096cdc48a95b695f1001d82dff14491b85895cb511bf21e6f96a3ca98704            24270 main/binary-amd64/Packages
+ 9c8f02cba8509fc8be86240b31491a70984b766e639a126a03a1566bf949935c             7554 main/binary-amd64/Packages.gz
 SHA512:
- 098e2cb6ad7e76fc17249d93c13bfd15643c493aaf5d3b116f6b20541489876439fb64f029ef05579baca1ac238963ce6df5f484e9746bff130a63ebda1eebaf            22911 main/binary-amd64/Packages
- 35709160dde6d7a295d81b544670ff6e89bfad586065a2dd0679d3aa4dc85a02f931acada84aa1ba7b7f837e263df2f8ebd1bd50d5a46c6b200282c5568eb455             7230 main/binary-amd64/Packages.gz
+ 6fcb4d22d1bb49a8c23c2804f05b146b4a87b22d4ea6be33259d2ef86855d96a36f4275d24dce49710031c0fb037500108c652e33561c263294cd20f8a5ba2ae            24270 main/binary-amd64/Packages
+ f0cb1cecf4e239ecab5ec452313f6abeff77bf799a50afc146c0b5ea5aa57812fbd0c90d297f690a8b23b96ad80abf482a33fd95298a3805176ad2834fcb72bc             7554 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQSrKLhP/jyOXmL03ECT8UJFD5nfNgUCazG84gAKCRCT8UJFD5nf
-NjfVAP4qdh68xsdRYndZoDB0Y14NFNvO5WdKC7g6bYxFkc988QD+LVAzeJ9/NdbE
-tohc/Re8AyyMCEsCkEjAwmocrXhyUQo=
-=Tfql
+iHUEARYKAB0WIQSrKLhP/jyOXmL03ECT8UJFD5nfNgUCazInGQAKCRCT8UJFD5nf
+NgimAP9pHJXo4IaT7acfoTP+2UJIdNgrPdUod1usriIWsdhodgD9FGALKl6P5QZ9
+ZRJSKmFDh30HZaWgKtIepJ3u2YDSLwc=
+=AyMM
 -----END PGP SIGNATURE-----
