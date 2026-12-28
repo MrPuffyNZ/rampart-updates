@@ -170,6 +170,30 @@ Rampart-Notes:
  - Corrected: ticking a country under Country blocking, or an interface under Intrusion detection, had no effect
 
 Package: rampart
+Version: 0.16.0
+Architecture: amd64
+Maintainer: Rampart maintainers <root@localhost>
+Depends: systemd (>= 252), nftables, iproute2, dnsmasq, ppp, iputils-ping, suricata, suricata-update, wireguard-tools, ca-certificates
+Filename: pool/rampart_0.16.0_amd64.deb
+Size: 9216004
+MD5sum: e2a131be67ac0c456f9ca392608bedc5
+SHA1: ede6169b3d2b5c7f9c0ec859fab17f3a055edee4
+SHA256: 617b0991672a40495ce8858337b6b6b64db9c72a85d12edc741692b375ad7835
+Section: net
+Priority: optional
+Description: Rampart router and firewall
+ Declarative router and firewall management for Linux: nftables firewall and
+ NAT, DHCP and DNS, WireGuard VPN, country blocking and Suricata intrusion
+ detection, with a web interface and staged, auto-reverting configuration.
+Rampart-Notes:
+ - New page under Security: "Malware & viruses". Everything on it is off until you turn it on with one button
+ - Blocks known malicious and phishing sites, networks run by criminals, and hacked computers, by three public lists that are fetched every day. Only the lists are downloaded; nobody is told which sites you visit
+ - Look up whether a site is blocked, and allow it with one click. An update never blocks it again. A damaged or strange list is refused, and yesterday's stays in use
+ - Watches your devices for signs of malware and ransomware, and tells you why. One sign is not enough, except for contact with a known malware or ransomware server
+ - Isolate a device: no internet, no other networks, no access to the router, until you reconnect it. By hand, or by itself if you switch that on. You can name devices that are never isolated by themselves
+ - Flood protection (DDoS), under Firewall rules: limits how many connections one internet address can open, stops a device of yours that floods others, and alerts you when a flood starts and stops. Off until you turn it on
+
+Package: rampart
 Version: 0.2.0
 Architecture: amd64
 Maintainer: Rampart maintainers <root@localhost>
