@@ -123,6 +123,30 @@ Rampart-Notes:
  - An alert when Backblaze refuses the key, or has not received the newest backup for 12 hours
 
 Package: rampart
+Version: 0.14.0
+Architecture: amd64
+Maintainer: Rampart maintainers <root@localhost>
+Depends: systemd (>= 252), nftables, iproute2, dnsmasq, ppp, iputils-ping, suricata, suricata-update, wireguard-tools, ca-certificates
+Filename: pool/rampart_0.14.0_amd64.deb
+Size: 9066836
+MD5sum: f01f8f758eac49d326fcf7dde23f53d7
+SHA1: d57dc84107fb52dab2293be23f363f1af3291979
+SHA256: 1632326e91d3c851df59813b74ebff5279f0e311876062c3cd501e6c6945d1f1
+Section: net
+Priority: optional
+Description: Rampart router and firewall
+ Declarative router and firewall management for Linux: nftables firewall and
+ NAT, DHCP and DNS, WireGuard VPN, country blocking and Suricata intrusion
+ detection, with a web interface and staged, auto-reverting configuration.
+Rampart-Notes:
+ - Your own detection signatures: be told when a device contacts a certain website, address or port, or have it blocked. No special language needed; those who know Suricata's can write or paste signatures
+ - Every signature of your own is checked by the detection engine before it is saved. Ones that would match all traffic, or reach into files or programs on the router, are refused
+ - "Handling" next to an alert: never block, always block, or switch off a single signature. Whole groups can be switched off too
+ - Silence an alert only until it happens often, such as 5 times within an hour. All of them stay on record
+ - Such changes no longer interrupt detection while the signatures load
+ - In the mode "Detect and block", a wrong signature can no longer lock you out of the router's page or SSH
+
+Package: rampart
 Version: 0.2.0
 Architecture: amd64
 Maintainer: Rampart maintainers <root@localhost>
