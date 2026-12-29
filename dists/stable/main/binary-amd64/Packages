@@ -250,6 +250,32 @@ Rampart-Notes:
  - Corrected: after switching from PPPoE to another kind of connection, its service was listed as failed
 
 Package: rampart
+Version: 0.19.0
+Architecture: amd64
+Maintainer: Rampart maintainers <root@localhost>
+Depends: systemd (>= 252), nftables, iproute2, dnsmasq, ppp, iputils-ping, suricata, suricata-update, wireguard-tools, ca-certificates
+Filename: pool/rampart_0.19.0_amd64.deb
+Size: 11626070
+MD5sum: 7f5e97113c81c8842ca8aedda61cfa3f
+SHA1: 0c34249923a365f4cbc8ff89831b8cec66582dc0
+SHA256: 5113f095c669e2d2d392d7d9962e2fd51f670c8705646b3d21224aace6757c75
+Section: net
+Priority: optional
+Description: Rampart router and firewall
+ Declarative router and firewall management for Linux: nftables firewall and
+ NAT, DHCP and DNS, WireGuard VPN, country blocking and Suricata intrusion
+ detection, with a web interface and staged, auto-reverting configuration.
+Rampart-Notes:
+ - New: "Check a file", a tab under Security → Malware protection. Give Rampart an attachment or a download that you do not trust, before you open it, and the antivirus engine ClamAV looks at it on the router
+ - The file is sent to nobody and is not kept. Only the result stays on the list, for 31 days
+ - It is off until you switch it on. Switching it on installs ClamAV from Debian and downloads about 110 MB of signatures; they are renewed every night. A failed or damaged download never replaces signatures that work
+ - The answer is never "safe". It is "Nothing found", "Malware found", "Suspicious" (such as a document with macros), "Not checked completely" (such as a file with a password, or a RAR archive) or "Not checked", each with what to do next
+ - Files up to 500 MB, one at a time. The engine uses 1 to 1.5 GB of memory and stops ten minutes after the last file. If the router is short of memory it refuses, so that the internet goes on
+ - Files are opened by programs without rights and without a network, never by the program that runs the router
+ - Rampart still cannot look into downloads that pass through it, because nearly all are encrypted. Keep antivirus on your computers
+ - Corrected: after an update that was taken back, the next update could leave the downloading of country, blocking and malware lists not working until a restart
+
+Package: rampart
 Version: 0.2.0
 Architecture: amd64
 Maintainer: Rampart maintainers <root@localhost>
