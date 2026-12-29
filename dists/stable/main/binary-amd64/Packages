@@ -194,6 +194,33 @@ Rampart-Notes:
  - Flood protection (DDoS), under Firewall rules: limits how many connections one internet address can open, stops a device of yours that floods others, and alerts you when a flood starts and stops. Off until you turn it on
 
 Package: rampart
+Version: 0.17.0
+Architecture: amd64
+Maintainer: Rampart maintainers <root@localhost>
+Depends: systemd (>= 252), nftables, iproute2, dnsmasq, ppp, iputils-ping, suricata, suricata-update, wireguard-tools, ca-certificates
+Filename: pool/rampart_0.17.0_amd64.deb
+Size: 9445210
+MD5sum: a8132ff75b655ccd24af15f03777b8aa
+SHA1: b896807a5e8ee2462796553393bb530327a36346
+SHA256: 2b432292d189c67031bd399fd8da59ec09dddf17a56024a22b3b3ad6606f3514
+Section: net
+Priority: optional
+Description: Rampart router and firewall
+ Declarative router and firewall management for Linux: nftables firewall and
+ NAT, DHCP and DNS, WireGuard VPN, country blocking and Suricata intrusion
+ detection, with a web interface and staged, auto-reverting configuration.
+Rampart-Notes:
+ - "Malware & viruses" is now "Malware protection", with six tabs: Overview, Detections, Devices, Quarantine, Scan coverage and Policies. Your settings stay as they are; they are on the Policies tab
+ - Every blocked malicious site or address, and every malware warning of Intrusion detection, is written down for 31 days: what set it off, whether anything was stopped, which device had the address at that moment, and what is safe to do next. You can switch this off
+ - Search, filter, export and review what was found. A review adds a note and never changes the evidence
+ - Restrict a device for 5 to 240 minutes. One person asks and another approves; it is taken back by itself after 90 seconds unless confirmed. "Isolate now" stays as it was, for emergencies
+ - New kinds of account: reviews detections, asks for restrictions, approves requests, or audits. Existing accounts keep their rights
+ - Files are not scanned on this router, and the pages say so with the reason instead of showing a zero. Nearly all downloads are encrypted, and Rampart does not open them. Keep antivirus on your computers
+ - Alerts seen at the router's own internet address now say so, instead of "Unknown device", and tell you how to find out which device it was
+ - A hint appears when Intrusion detection inspects only the internet side, because alerts then cannot name a device
+ - Alerts that were dropped before they could be e-mailed are now counted
+
+Package: rampart
 Version: 0.2.0
 Architecture: amd64
 Maintainer: Rampart maintainers <root@localhost>
