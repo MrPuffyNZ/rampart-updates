@@ -276,6 +276,28 @@ Rampart-Notes:
  - Corrected: after an update that was taken back, the next update could leave the downloading of country, blocking and malware lists not working until a restart
 
 Package: rampart
+Version: 0.19.1
+Architecture: amd64
+Maintainer: Rampart maintainers <root@localhost>
+Depends: systemd (>= 252), nftables, iproute2, dnsmasq, ppp, iputils-ping, suricata, suricata-update, wireguard-tools, ca-certificates
+Filename: pool/rampart_0.19.1_amd64.deb
+Size: 11626280
+MD5sum: 24ec6ed6ff5384556332fc13d99a69cb
+SHA1: add0d7e40e1dbf9e77473152273c431fd7846d82
+SHA256: a114e4d5b86b04aa237186a446022721b36d7783f73e3ddc8701d07291e8aac0
+Section: net
+Priority: optional
+Description: Rampart router and firewall
+ Declarative router and firewall management for Linux: nftables firewall and
+ NAT, DHCP and DNS, WireGuard VPN, country blocking and Suricata intrusion
+ detection, with a web interface and staged, auto-reverting configuration.
+Rampart-Notes:
+ - Corrected: with "Flood protection" on, mail, websites and FTP could become very slow on a busy computer. The switch also limited your own devices to 200 new connections a second, counted small unanswered packets of torrents and games as connections, and threw away the mail program's connections together with them
+ - Flood protection now limits the internet side only. It can be switched on again
+ - New and off by default: "Also limit devices on my own networks", with limits higher than before, and TCP counted apart from everything else
+ - Corrected: a list download could, very rarely, be reported as failed although it had arrived
+
+Package: rampart
 Version: 0.2.0
 Architecture: amd64
 Maintainer: Rampart maintainers <root@localhost>
