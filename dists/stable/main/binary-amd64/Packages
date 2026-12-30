@@ -341,6 +341,28 @@ Rampart-Notes:
  - New: "Restart router" under System → Settings. It asks first, waits while software is being installed or a change is not confirmed yet, and brings the sign-in page back when the router is ready. Only administrators can use it, and the audit log keeps a record
 
 Package: rampart
+Version: 0.20.1
+Architecture: amd64
+Maintainer: Rampart maintainers <root@localhost>
+Depends: systemd (>= 252), nftables, iproute2, dnsmasq, ppp, iputils-ping, suricata, suricata-update, wireguard-tools, ca-certificates
+Filename: pool/rampart_0.20.1_amd64.deb
+Size: 11634658
+MD5sum: 5f712e265872d7b731290583bf7375d6
+SHA1: 9a43192c88769f1b649fb7ab35a4bc76d406361e
+SHA256: eac0f9da71fa89e2f099c6033e23d58eb7fa779a2a08aa0ad3ec6e37fb766e1b
+Section: net
+Priority: optional
+Description: Rampart router and firewall
+ Declarative router and firewall management for Linux: nftables firewall and
+ NAT, DHCP and DNS, WireGuard VPN, country blocking and Suricata intrusion
+ detection, with a web interface and staged, auto-reverting configuration.
+Rampart-Notes:
+ - Corrected: downloads from far away could be very slow, although nearby speed tests were fast. On some mini PCs the processor slept so deeply between packets that the network port ran full and lost data. The router now keeps the processor ready. "Save power" under System → Settings brings the old behaviour back
+ - The work of simple network ports, such as many Realtek ones, is now shared between all processor cores
+ - New: the details of a port on the Interfaces page show how many packets were lost because the port was full
+ - The notes for 0.20.0 said that "Restart router" waits while software is being installed. It refuses, and you try again a little later
+
+Package: rampart
 Version: 0.3.0
 Architecture: amd64
 Maintainer: Rampart maintainers <root@localhost>
