@@ -322,6 +322,25 @@ Rampart-Notes:
  - Firewall rules: optional blocking of internet addresses that scan this router
 
 Package: rampart
+Version: 0.20.0
+Architecture: amd64
+Maintainer: Rampart maintainers <root@localhost>
+Depends: systemd (>= 252), nftables, iproute2, dnsmasq, ppp, iputils-ping, suricata, suricata-update, wireguard-tools, ca-certificates
+Filename: pool/rampart_0.20.0_amd64.deb
+Size: 11629858
+MD5sum: 30768d21b10cfde02abeb613bd12203c
+SHA1: 04b390dcb39477aed8d2a39bc3b7a53624b509de
+SHA256: 2e97ffa0ab8034e1ee75653ae51c33753d5d052e8d86de821bfe307f459cacd6
+Section: net
+Priority: optional
+Description: Rampart router and firewall
+ Declarative router and firewall management for Linux: nftables firewall and
+ NAT, DHCP and DNS, WireGuard VPN, country blocking and Suricata intrusion
+ detection, with a web interface and staged, auto-reverting configuration.
+Rampart-Notes:
+ - New: "Restart router" under System → Settings. It asks first, waits while software is being installed or a change is not confirmed yet, and brings the sign-in page back when the router is ready. Only administrators can use it, and the audit log keeps a record
+
+Package: rampart
 Version: 0.3.0
 Architecture: amd64
 Maintainer: Rampart maintainers <root@localhost>
